@@ -18,6 +18,7 @@ const typewriterLines = [
 ];
 
 const navLinks = [
+  { id: "internship", label: "Internship" },
   { id: "work", label: "Work" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
@@ -402,8 +403,7 @@ function App() {
               {typewriterText}
             </p>
             <p className="hero-bio">
-              Full stack engineer who builds clean, scalable systems and
-              occasionally wins dance competitions.
+              Full-stack Software Engineer focused on Vue.js, React.js, Python, and creating scalable, user-centric web applications.
             </p>
             <div className="hero-actions">
               <a
@@ -429,7 +429,7 @@ function App() {
               <p className="nerd-line">
                 <span className="prompt-sign">$</span>
                 stack --primary
-                <span className="panel-output">react node.js python odoo</span>
+                <span className="panel-output">javascript react node.js python </span>
               </p>
               <p className="nerd-line">
                 <span className="prompt-sign">$</span>
@@ -447,30 +447,134 @@ function App() {
         </section>
 
         <section
-          id="work"
+          id="internship"
           className="section reveal"
           style={{ "--delay": "40ms" }}
         >
-          <h2 className="section-heading">// 02 — Work Experience</h2>
-          <article className="timeline-entry" data-parallax-speed="0.3">
-            <p className="timestamp" data-parallax-speed="0.18">
-              // 15 Jan 2018 → Present
-            </p>
-            <h3>Software Engineer</h3>
-            <p className="org-name">Code Cube Technology</p>
+          <h2 className="section-heading">// 02 — Internship</h2>
+          <article className="timeline-entry" data-parallax-speed="0.26">
+            <p className="timestamp">// January 2018 → June 2018</p>
+            <h3>Odoo Developer (Internship)</h3>
+            <p className="org-name">CodeCube Technologies</p>
+            <p className="org-location">FARIDABAD, Haryana</p>
             <ul className="plain-list">
               <li>
-                Design, development, and testing of Odoo (OpenERP) addons,
+                Design, development, and testing of Odoo (Open ERP) add-ons,
                 projects, products, and interfaces.
               </li>
-              <li>Customer-facing guidance on Odoo module functionality.</li>
               <li>
-                Writing maintainable code that efficiently maps to business
-                requirements.
+                Hosting an application with different port and configuring Linux
+                firewall.
               </li>
               <li>
-                Cross-team collaboration for on-time delivery of features and
-                documentation.
+                Integrating customer web application in Odoo and testing new
+                features built by the development team.
+              </li>
+              <li>
+                Interacts with customers and provide guidance of Odoo (Open ERP)
+                module functionality.
+              </li>
+              <li>
+                Maintain application code which effectively and efficiently
+                implements business requirements.
+              </li>
+              <li>
+                Work with fellow developers to provide on-time and complete
+                features, documentation, and peer training.
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <section
+          id="work"
+          className="section reveal"
+          style={{ "--delay": "80ms" }}
+        >
+          <h2 className="section-heading">// 03 — Work Experience</h2>
+          <article className="timeline-entry" data-parallax-speed="0.3">
+            <p className="timestamp" data-parallax-speed="0.18">
+              // Feb 2021 → Present
+            </p>
+            <h3>Software Engineer</h3>
+            <p className="org-name">Mindfire Solutions</p>
+            <p className="org-location">
+              Project: Configuration Management UI Dashboard
+            </p>
+            <ul className="plain-list">
+              <li>
+                Developed highly interactive and responsive dashboards using
+                Vue.js, Vue Router, and modern state management patterns.
+              </li>
+              <li>
+                Built modular and reusable UI components, dynamic forms, and
+                configuration workflows based on product specifications.
+              </li>
+              <li>
+                Implemented server-side pagination, advanced search, filtering,
+                and sorting for handling large datasets efficiently.
+              </li>
+              <li>
+                Designed responsive UI layouts, tables, dialogs, and dashboard
+                components with a consistent visual experience.
+              </li>
+              <li>
+                Developed backend services using FastAPI to support
+                configuration management, deployment workflows, and data
+                processing operations.
+              </li>
+              <li>
+                Optimized backend processing and database interactions for
+                improved scalability and performance.
+              </li>
+              <li>
+                Implemented authentication and role-based access control for
+                secure configuration and deployment management.
+              </li>
+              <li>
+                Particulars: Vue.js, Vue Router, Vuex, Python, FastAPI, Docker,
+                PostgreSQL, Tailwind CSS.
+              </li>
+            </ul>
+          </article>
+          <article className="timeline-entry" data-parallax-speed="0.24">
+            <p className="timestamp" data-parallax-speed="0.14">
+              // Oct 2018 → Nov 2020
+            </p>
+            <h3>Software Engineer</h3>
+            <p className="org-name">ZENTRUM TECHNOLOGIES</p>
+            <p className="org-location">Project: Kojo</p>
+            <ul className="plain-list">
+              <li>
+                Developed and maintained a web application to manage employee
+                attendance workflows and user records.
+              </li>
+              <li>
+                Integrated KOJO hardware attendance devices for reliable punch
+                in and punch out data capture.
+              </li>
+              <li>
+                Generated and optimized attendance reports with punch timelines
+                for operational and payroll use.
+              </li>
+              <li>
+                Built Redux-based state management to handle real-time attendance
+                status updates across modules.
+              </li>
+              <li>
+                Implemented secure backend APIs in Node.js for attendance sync,
+                validation, and report generation.
+              </li>
+              <li>
+                Worked with stakeholders to troubleshoot data mismatches and
+                improve device-to-application reliability.
+              </li>
+              <li>
+                Collaborated with QA and support teams to deliver bug fixes and
+                incremental feature releases.
+              </li>
+              <li>
+                Technologies used: React.js, Redux, Node.js, HTML, CSS, MySQL.
               </li>
             </ul>
           </article>
@@ -479,9 +583,9 @@ function App() {
         <section
           id="skills"
           className="section reveal"
-          style={{ "--delay": "80ms" }}
+          style={{ "--delay": "100ms" }}
         >
-          <h2 className="section-heading">// 03 — Skills</h2>
+          <h2 className="section-heading">// 04 — Skills</h2>
           <div className="skill-groups" data-parallax-speed="0.24">
             {skills.map((group) => (
               <div className="skill-row" key={group.label}>
@@ -499,9 +603,9 @@ function App() {
         <section
           id="projects"
           className="section reveal"
-          style={{ "--delay": "100ms" }}
+          style={{ "--delay": "120ms" }}
         >
-          <h2 className="section-heading">// 04 — Personal Projects</h2>
+          <h2 className="section-heading">// 05 — Personal Projects</h2>
           <div className="projects-grid" data-parallax-speed="0.2">
             <article className="project-card">
               <p className="project-file">projects.todo.tsx</p>
@@ -542,9 +646,9 @@ function App() {
         <section
           id="education"
           className="section reveal"
-          style={{ "--delay": "120ms" }}
+          style={{ "--delay": "140ms" }}
         >
-          <h2 className="section-heading">// 05 — Education</h2>
+          <h2 className="section-heading">// 06 — Education</h2>
           <div className="table-wrap">
             <table data-parallax-speed="0.2">
               <thead>
@@ -594,9 +698,9 @@ function App() {
         <section
           id="achievements"
           className="section reveal"
-          style={{ "--delay": "140ms" }}
+          style={{ "--delay": "160ms" }}
         >
-          <h2 className="section-heading">// 06 — Achievements</h2>
+          <h2 className="section-heading">// 07 — Achievements</h2>
           <ol className="achievement-list" data-parallax-speed="0.2">
             {achievements.map((achievement) => (
               <li key={achievement}>{achievement}</li>
@@ -607,9 +711,9 @@ function App() {
         <section
           id="hobbies"
           className="section reveal"
-          style={{ "--delay": "160ms" }}
+          style={{ "--delay": "180ms" }}
         >
-          <h2 className="section-heading">// 07 — Hobbies</h2>
+          <h2 className="section-heading">// 08 — Hobbies</h2>
           <div className="tag-wrap" data-parallax-speed="0.16">
             {hobbies.map((hobby) => (
               <code key={hobby}>{hobby}</code>
@@ -620,9 +724,9 @@ function App() {
         <section
           id="contact"
           className="section reveal"
-          style={{ "--delay": "180ms" }}
+          style={{ "--delay": "200ms" }}
         >
-          <h2 className="section-heading">// 08 — Contact + Socials</h2>
+          <h2 className="section-heading">// 09 — Contact + Socials</h2>
           <p className="contact-prompt">&gt; reach_out --via email or linkedin</p>
           <div className="social-row" data-parallax-speed="0.2">
             <a
