@@ -457,32 +457,13 @@ function App() {
             <h3>Odoo Developer (Internship)</h3>
             <p className="org-name">CodeCube Technologies</p>
             <p className="org-location">FARIDABAD, Haryana</p>
-            <ul className="plain-list">
-              <li>
-                Design, development, and testing of Odoo (Open ERP) add-ons,
-                projects, products, and interfaces.
-              </li>
-              <li>
-                Hosting an application with different port and configuring Linux
-                firewall.
-              </li>
-              <li>
-                Integrating customer web application in Odoo and testing new
-                features built by the development team.
-              </li>
-              <li>
-                Interacts with customers and provide guidance of Odoo (Open ERP)
-                module functionality.
-              </li>
-              <li>
-                Maintain application code which effectively and efficiently
-                implements business requirements.
-              </li>
-              <li>
-                Work with fellow developers to provide on-time and complete
-                features, documentation, and peer training.
-              </li>
-            </ul>
+            <p className="work-summary">
+              Supported the design, development, and testing of Odoo modules,
+              integrations, and business workflows during internship. Worked on
+              Linux deployment basics, feature validation, and customer-facing
+              module guidance while collaborating with the team on timely
+              delivery and documentation.
+            </p>
           </article>
         </section>
 
@@ -501,41 +482,15 @@ function App() {
             <p className="org-location">
               Project: Configuration Management UI Dashboard
             </p>
-            <ul className="plain-list">
-              <li>
-                Developed highly interactive and responsive dashboards using
-                Vue.js, Vue Router, and modern state management patterns.
-              </li>
-              <li>
-                Built modular and reusable UI components, dynamic forms, and
-                configuration workflows based on product specifications.
-              </li>
-              <li>
-                Implemented server-side pagination, advanced search, filtering,
-                and sorting for handling large datasets efficiently.
-              </li>
-              <li>
-                Designed responsive UI layouts, tables, dialogs, and dashboard
-                components with a consistent visual experience.
-              </li>
-              <li>
-                Developed backend services using FastAPI to support
-                configuration management, deployment workflows, and data
-                processing operations.
-              </li>
-              <li>
-                Optimized backend processing and database interactions for
-                improved scalability and performance.
-              </li>
-              <li>
-                Implemented authentication and role-based access control for
-                secure configuration and deployment management.
-              </li>
-              <li>
-                Particulars: Vue.js, Vue Router, Vuex, Python, FastAPI, Docker,
-                PostgreSQL, Tailwind CSS.
-              </li>
-            </ul>
+            <p className="work-summary">
+              Built a highly interactive Configuration Management UI Dashboard
+              using Vue.js, Vue Router, and Vuex with reusable components,
+              dynamic forms, and efficient search/filter/pagination for large
+              datasets. Developed FastAPI backend services for configuration and
+              deployment workflows, optimized processing performance, and
+              implemented role-based access control. Stack: Vue.js, Vue Router,
+              Vuex, Python, FastAPI, Docker, PostgreSQL, Tailwind CSS.
+            </p>
           </article>
           <article className="timeline-entry" data-parallax-speed="0.24">
             <p className="timestamp" data-parallax-speed="0.14">
@@ -544,39 +499,14 @@ function App() {
             <h3>Software Engineer</h3>
             <p className="org-name">ZENTRUM TECHNOLOGIES</p>
             <p className="org-location">Project: Kojo</p>
-            <ul className="plain-list">
-              <li>
-                Developed and maintained a web application to manage employee
-                attendance workflows and user records.
-              </li>
-              <li>
-                Integrated KOJO hardware attendance devices for reliable punch
-                in and punch out data capture.
-              </li>
-              <li>
-                Generated and optimized attendance reports with punch timelines
-                for operational and payroll use.
-              </li>
-              <li>
-                Built Redux-based state management to handle real-time attendance
-                status updates across modules.
-              </li>
-              <li>
-                Implemented secure backend APIs in Node.js for attendance sync,
-                validation, and report generation.
-              </li>
-              <li>
-                Worked with stakeholders to troubleshoot data mismatches and
-                improve device-to-application reliability.
-              </li>
-              <li>
-                Collaborated with QA and support teams to deliver bug fixes and
-                incremental feature releases.
-              </li>
-              <li>
-                Technologies used: React.js, Redux, Node.js, HTML, CSS, MySQL.
-              </li>
-            </ul>
+            <p className="work-summary">
+              Developed and maintained the Kojo attendance platform with KOJO
+              hardware integration to reliably capture punch-in/punch-out user
+              records. Built reporting flows and backend APIs for attendance
+              processing, while improving sync reliability and issue resolution
+              across releases. Stack: React.js, Redux, Node.js, HTML, CSS,
+              MySQL.
+            </p>
           </article>
         </section>
 
@@ -677,18 +607,6 @@ function App() {
                   </td>
                   <td>// 2016</td>
                   <td>75.77%</td>
-                </tr>
-                <tr>
-                  <td>12th — CBSE</td>
-                  <td>Doon Valley Public School, Dehradun</td>
-                  <td>// 2013</td>
-                  <td>7.0 CGPA</td>
-                </tr>
-                <tr>
-                  <td>10th — CBSE</td>
-                  <td>Doon Valley Public School, Dehradun</td>
-                  <td>// 2011</td>
-                  <td>7.0 CGPA</td>
                 </tr>
               </tbody>
             </table>
