@@ -1,6 +1,5 @@
 import { useEffect, useLayoutEffect, useState } from "react";
 import {
-  ArrowUpRight,
   Github,
   Instagram,
   Linkedin,
@@ -20,7 +19,6 @@ const navLinks = [
   { id: "internship", label: "Internship" },
   { id: "work", label: "Work" },
   { id: "skills", label: "Skills" },
-  { id: "projects", label: "Projects" },
   { id: "education", label: "Education" },
   { id: "achievements", label: "Achievements" },
   { id: "hobbies", label: "Hobbies" },
@@ -530,54 +528,11 @@ function App() {
         </section>
 
         <section
-          id="projects"
-          className="section reveal"
-          style={{ "--delay": "120ms" }}
-        >
-          <h2 className="section-heading">// 05 — Personal Projects</h2>
-          <div className="projects-grid" data-parallax-speed="0.2">
-            <article className="project-card">
-              <p className="project-file">projects.todo.tsx</p>
-              <p className="project-summary">// TODO: push projects to github</p>
-              <div className="tag-wrap">
-                <code>react</code>
-                <code>node.js</code>
-                <code>typescript</code>
-              </div>
-              <a
-                className="project-link"
-                href="https://github.com/prarthana-bahuguna03"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>live</span>
-                <ArrowUpRight size={14} />
-              </a>
-            </article>
-            <article className="project-card">
-              <p className="project-file">portfolio.rebuild.jsx</p>
-              <p className="project-summary">
-                React migration with motion-rich, lightweight interactions.
-              </p>
-              <div className="tag-wrap">
-                <code>react</code>
-                <code>vite</code>
-                <code>css</code>
-              </div>
-              <a className="project-link" href="#hero">
-                <span>live</span>
-                <ArrowUpRight size={14} />
-              </a>
-            </article>
-          </div>
-        </section>
-
-        <section
           id="education"
           className="section reveal"
           style={{ "--delay": "140ms" }}
         >
-          <h2 className="section-heading">// 06 — Education</h2>
+          <h2 className="section-heading">// 05 — Education</h2>
           <div className="table-wrap">
             <table data-parallax-speed="0.2">
               <thead>
@@ -617,7 +572,7 @@ function App() {
           className="section reveal"
           style={{ "--delay": "160ms" }}
         >
-          <h2 className="section-heading">// 07 — Achievements</h2>
+          <h2 className="section-heading">// 06 — Achievements</h2>
           <ol className="achievement-list" data-parallax-speed="0.2">
             {achievements.map((achievement) => (
               <li key={achievement}>{achievement}</li>
@@ -630,7 +585,7 @@ function App() {
           className="section reveal"
           style={{ "--delay": "180ms" }}
         >
-          <h2 className="section-heading">// 08 — Hobbies</h2>
+          <h2 className="section-heading">// 07 — Hobbies</h2>
           <div className="tag-wrap" data-parallax-speed="0.16">
             {hobbies.map((hobby) => (
               <code key={hobby}>{hobby}</code>
@@ -643,7 +598,7 @@ function App() {
           className="section reveal"
           style={{ "--delay": "200ms" }}
         >
-          <h2 className="section-heading">// 09 — Contact + Socials</h2>
+          <h2 className="section-heading">// 08 — Contact + Socials</h2>
           <p className="contact-prompt">&gt; reach_out --via email or linkedin</p>
           <div className="social-row" data-parallax-speed="0.2">
             <a
