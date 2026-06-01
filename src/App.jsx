@@ -13,7 +13,6 @@ const THEME_KEY = "prarthana-portfolio-theme";
 const typewriterLines = [
   "Senior Full Stack Engineer",
   "React · Node.js · Python",
-  "Odoo / ERP Specialist",
   "7+ Years of Building Things",
 ];
 
